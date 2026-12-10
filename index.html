@@ -650,6 +650,18 @@
         grid-template-columns: 1fr;
       }
     }
+
+    /* Celular: el encabezado solo lleva el logo y "Cotizar proyecto" para que no se corte */
+    .nav-actions .btn-pill { white-space: nowrap; }
+    @media (max-width: 560px) {
+      .nav-inner { padding: 0 16px; gap: 12px; }
+      .nav-actions .btn-ghost { display: none; }
+      .footer-links { flex-wrap: wrap; justify-content: center; }
+    }
+    @media (max-width: 360px) {
+      .nav-actions .btn-pill { padding: 8px 12px; font-size: 14px; }
+      .brand { gap: 8px; }
+    }
   </style>
 </head>
 <body>
